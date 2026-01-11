@@ -1,0 +1,81 @@
+/* Basis reset */
+* {
+  box-sizing: border-box;
+}
+
+/* Algemene pagina-instelling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Centrale container */
+.container {
+  max-width: 500px;
+  margin: 0 auto;          /* centreert horizontaal */
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Titels */
+h1 {
+  text-align: center;
+}
+
+#stats {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+
+/* Lijst */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px; 
+}
+
+li span {
+  text-align: left;
+}
+
+
+/* Form */
+form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+}
+
+li button {
+  width: auto;          /* niet meer volle breedte */
+  padding: 4px 8px;     /* kleiner */
+  font-size: 14px;
+}
+
+/* Knoppen */
+button {
+  cursor: pointer;
+}
+
+a {
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+}
